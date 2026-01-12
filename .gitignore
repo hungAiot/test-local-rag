@@ -1,0 +1,100 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# mypy
+.mypy_cache/
+.dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# Environment variables
+.env
+.env.*
+
+# SQLite DBs and vector DBs
+vector_db/
+*.sqlite3
+
+# Ignore Python virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Ignore frontend build artifacts
+frontend/__pycache__/
+frontend/*.pyc
+frontend/.pytest_cache/
+frontend/.ipynb_checkpoints/
+frontend/venv/
+frontend/env/
+frontend/.env
+
+# Ignore backend build artifacts
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+backend/.ipynb_checkpoints/
+backend/venv/
+backend/env/
+backend/.env
+
+# Ignore Docker build cache
+**/Dockerfile*
+**/docker-compose*.yml

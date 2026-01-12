@@ -1,0 +1,26 @@
+services:
+  backend:
+    build: ./backend
+    container_name: rag_backend
+    volumes:
+      - ./backend/vector_db:/app/vector_db # Lưu trữ vector DB để không mất dữ liệu khi restart
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+    deploy:
+      resources:
+        limits:
+          memory: 3gb # Giới hạn RAM an toàn cho Backend
+
+  frontend:
+    build: ./frontend
+    container_name: rag_frontend
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend
+    deploy:
+      resources:
+        limits:
+          memory: 1gb
