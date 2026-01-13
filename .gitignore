@@ -98,3 +98,9 @@ backend/.env
 # Ignore Docker build cache
 **/Dockerfile*
 **/docker-compose*.yml
+
+# Data directories
+qdrant_data/
+redis_data/
+uploads/
+
