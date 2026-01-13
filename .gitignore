@@ -104,3 +104,8 @@ qdrant_data/
 redis_data/
 uploads/
 
+
+# Chainlit
+frontend/.chainlit/
+frontend/.files/
+
