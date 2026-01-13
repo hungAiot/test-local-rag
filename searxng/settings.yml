@@ -1,0 +1,67 @@
+# SearXNG configuration
+use_default_settings: true
+
+search:
+  safe_search: 0
+  autocomplete: ""
+  default_lang: "vi"
+  formats:
+    - html
+    - json
+
+server:
+  secret_key: "agentic-rag-searxng-secret-key-2024"
+  limiter: false
+  image_proxy: false
+  bind_address: "0.0.0.0"
+  port: 8080
+  # Fix X-Forwarded-For error by trusting the Docker network proxy
+  real_ip:
+    enabled: true
+    x_for_count: 1
+    prefixes:
+      - "10.0.0.0/8"
+      - "172.16.0.0/12"
+      - "192.168.0.0/16"
+
+ui:
+  static_use_hash: true
+  default_locale: "vi"
+  query_in_title: true
+  infinite_scroll: true
+
+# Enable search engines
+engines:
+  - name: google
+    engine: google
+    shortcut: g
+    disabled: false
+  
+  - name: bing
+    engine: bing
+    shortcut: b
+    disabled: false
+  
+  - name: duckduckgo
+    engine: duckduckgo
+    shortcut: ddg
+    disabled: false
+  
+  - name: wikipedia
+    engine: wikipedia
+    shortcut: wp
+    disabled: false
+
+  # Disable problematic engines
+  - name: ahmia
+    engine: ahmia
+    disabled: true
+  
+  - name: torch
+    engine: torch
+    disabled: true
+
+# Output format for API calls
+outgoing:
+  request_timeout: 30.0
+  useragent_suffix: ""
